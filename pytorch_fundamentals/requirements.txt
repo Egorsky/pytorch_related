@@ -1,0 +1,11 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+pillow>=10,<13
+jupyterlab>=4,<5
+ipykernel>=6,<8
+torchmetrics>=1.4,<2
+torchinfo>=1.8,<2
+tqdm>=4.66,<5
+requests>=2.31,<3
